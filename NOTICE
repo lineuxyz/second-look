@@ -1,0 +1,17 @@
+second-look
+Copyright (c) 2026 lineuxyz
+Licensed under the MIT License (see LICENSE).
+
+This pack takes ideas, not text or code, from two Apache-2.0 projects. They are listed here for
+attribution:
+
+- alibaba/open-code-review (https://github.com/alibaba/open-code-review), Apache License 2.0.
+  Ideas: treat review comments as claims to verify; separate reproduced from uncertain findings;
+  report review coverage; read-only by default.
+
+- google/elephant-goldfish-model (https://github.com/google/elephant-goldfish-model),
+  Copyright 2026 Google LLC, Apache License 2.0.
+  Ideas: an isolated, context-free reviewer subagent to counter self-review bias; per-finding
+  resolution classes when handling review feedback.
+
+All wording in this repository is original. See CREDITS.md for the full list of sources.

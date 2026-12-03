@@ -1,0 +1,10 @@
+{
+  "name": "second-look",
+  "version": "1.0.0",
+  "description": "Code review for coding agents: real findings only, ranked by severity, each with file:line, a failure scenario and a confidence, and an honest 'nothing to fix' on clean code. Also covers handling review feedback: verify, then apply or push back.",
+  "author": { "name": "lineuxyz", "url": "https://github.com/lineuxyz" },
+  "homepage": "https://github.com/lineuxyz/second-look",
+  "repository": "https://github.com/lineuxyz/second-look",
+  "license": "MIT",
+  "keywords": ["code-review", "pull-request", "diff", "review-feedback", "false-positives", "security-review", "claude-code", "codex", "agent-skills"]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "second-look",
+  "owner": {
+    "name": "lineuxyz",
+    "url": "https://github.com/lineuxyz"
+  },
+  "description": "Code review discipline for coding agents: verified findings, no invented ones, and honest handling of review feedback.",
+  "plugins": [
+    {
+      "name": "second-look",
+      "source": "./",
+      "description": "Review diffs and PRs with ranked, evidence-backed findings and no padding; check review comments before applying them.",
+      "version": "1.0.0"
+    }
+  ]
+}

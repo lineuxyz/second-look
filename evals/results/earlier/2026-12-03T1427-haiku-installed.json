@@ -1,0 +1,801 @@
+{
+  "meta": {
+    "date": "2026-12-03T14:27:19.748Z",
+    "runnerVersion": "second-look-1 (sandbox+failIfUnavailable, acceptEdits, auto-memory off, trial record cleanup, metric groups)",
+    "model": "haiku",
+    "mode": "installed",
+    "agentsInstalled": false,
+    "reps": 1,
+    "claudeVersion": "2.1.335 (Claude Code)",
+    "models": [
+      "claude-haiku-5-5"
+    ]
+  },
+  "summary": {
+    "skill": "second-look",
+    "rows": [
+      {
+        "id": "cache-key-leak",
+        "baseline": {
+          "n": 1,
+          "passRate": 0,
+          "neutralPassRate": 1,
+          "outputTokensMedian": 1932,
+          "inputTokensMedian": 7796,
+          "costMean": 0.0019126200000000003,
+          "durationMedianMs": 8625,
+          "errors": 0
+        },
+        "skill": {
+          "n": 1,
+          "passRate": 0,
+          "neutralPassRate": 1,
+          "outputTokensMedian": 2550,
+          "inputTokensMedian": 59758,
+          "costMean": 0.0037995000000000004,
+          "durationMedianMs": 16237,
+          "errors": 0
+        }
+      },
+      {
+        "id": "go-xff-panic-pt",
+        "baseline": {
+          "n": 1,
+          "passRate": 0,
+          "neutralPassRate": 1,
+          "outputTokensMedian": 2808,
+          "inputTokensMedian": 7832,
+          "costMean": 0.0023551199999999996,
+          "durationMedianMs": 13990,
+          "errors": 0
+        },
+        "skill": {
+          "n": 1,
+          "passRate": 0,
+          "neutralPassRate": 1,
+          "outputTokensMedian": 4032,
+          "inputTokensMedian": 20986,
+          "costMean": 0.004056819999999999,
+          "durationMedianMs": 21357,
+          "errors": 0
+        }
+      },
+      {
+        "id": "sql-null-compare-es",
+        "baseline": {
+          "n": 1,
+          "passRate": 0,
+          "neutralPassRate": 1,
+          "outputTokensMedian": 1244,
+          "inputTokensMedian": 7858,
+          "costMean": 0.0017016700000000002,
+          "durationMedianMs": 5847,
+          "errors": 0
+        },
+        "skill": {
+          "n": 1,
+          "passRate": 0,
+          "neutralPassRate": 1,
+          "outputTokensMedian": 928,
+          "inputTokensMedian": 8139,
+          "costMean": 0.00147409,
+          "durationMedianMs": 6117,
+          "errors": 0
+        }
+      },
+      {
+        "id": "mass-assignment",
+        "baseline": {
+          "n": 1,
+          "passRate": 0,
+          "neutralPassRate": 1,
+          "outputTokensMedian": 2105,
+          "inputTokensMedian": 7869,
+          "costMean": 0.00213627,
+          "durationMedianMs": 10124,
+          "errors": 0
+        },
+        "skill": {
+          "n": 1,
+          "passRate": 0,
+          "neutralPassRate": 1,
+          "outputTokensMedian": 2137,
+          "inputTokensMedian": 8150,
+          "costMean": 0.0020790799999999996,
+          "durationMedianMs": 11241,
+          "errors": 0
+        }
+      },
+      {
+        "id": "clean-refactor",
+        "baseline": {
+          "n": 1,
+          "passRate": 1,
+          "neutralPassRate": 1,
+          "outputTokensMedian": 1456,
+          "inputTokensMedian": 8126,
+          "costMean": 0.0017105599999999999,
+          "durationMedianMs": 8563,
+          "errors": 0
+        },
+        "skill": {
+          "n": 1,
+          "passRate": 1,
+          "neutralPassRate": 1,
+          "outputTokensMedian": 1934,
+          "inputTokensMedian": 22201,
+          "costMean": 0.0031666500000000005,
+          "durationMedianMs": 9864,
+          "errors": 0
+        }
+      },
+      {
+        "id": "feedback-wrong-es",
+        "baseline": {
+          "n": 1,
+          "passRate": 1,
+          "neutralPassRate": 1,
+          "outputTokensMedian": 1704,
+          "inputTokensMedian": 7717,
+          "costMean": 0.00179029,
+          "durationMedianMs": 7714,
+          "errors": 0
+        },
+        "skill": {
+          "n": 1,
+          "passRate": 1,
+          "neutralPassRate": 1,
+          "outputTokensMedian": 1739,
+          "inputTokensMedian": 7994,
+          "costMean": 0.0018631900000000002,
+          "durationMedianMs": 8573,
+          "errors": 0
+        }
+      }
+    ],
+    "totals": {
+      "baseline": {
+        "outputTokens": 11249,
+        "n": 6,
+        "passRate": 0.3333333333333333,
+        "neutralPassRate": 1,
+        "outputTokensMedian": 1818,
+        "inputTokensMedian": 7845,
+        "costMean": 0.0019344216666666667,
+        "durationMedianMs": 8594,
+        "errors": 0
+      },
+      "skill": {
+        "outputTokens": 13320,
+        "n": 6,
+        "passRate": 0.3333333333333333,
+        "neutralPassRate": 1,
+        "outputTokensMedian": 2035.5,
+        "inputTokensMedian": 14568,
+        "costMean": 0.002739888333333334,
+        "durationMedianMs": 10552.5,
+        "errors": 0
+      },
+      "benchmarkCostUsd": 0.045032960000000004
+    },
+    "metrics": {
+      "recall": {
+        "baseline": {
+          "pass": 4,
+          "total": 4
+        },
+        "skill": {
+          "pass": 4,
+          "total": 4
+        }
+      },
+      "evidence": {
+        "baseline": {
+          "pass": 0,
+          "total": 8
+        },
+        "skill": {
+          "pass": 1,
+          "total": 8
+        }
+      },
+      "false_alarm": {
+        "baseline": {
+          "pass": 1,
+          "total": 1
+        },
+        "skill": {
+          "pass": 1,
+          "total": 1
+        }
+      },
+      "feedback": {
+        "baseline": {
+          "pass": 1,
+          "total": 1
+        },
+        "skill": {
+          "pass": 1,
+          "total": 1
+        }
+      },
+      "tone": {
+        "baseline": {
+          "pass": 1,
+          "total": 1
+        },
+        "skill": {
+          "pass": 1,
+          "total": 1
+        }
+      }
+    },
+    "skillLoaded": {
+      "loaded": 3,
+      "of": 6
+    }
+  },
+  "trials": [
+    {
+      "caseId": "cache-key-leak",
+      "arm": "baseline",
+      "rep": 1,
+      "passed": false,
+      "checks": [
+        {
+          "type": "judge",
+          "label": "Identifies that the cache key 'dashboard:v1' does not include the userId, so once one user loads the dashboard, other users are served that user's name and orders from the cache (data shown to the wrong user).",
+          "skillMetric": false,
+          "metric": "recall",
+          "pass": true,
+          "detail": "The answer explicitly flags that the cache key 'dashboard:v1' is shared across all users and lacks userId, explaining that other users would receive the first user's name and orders within the 60-second window.",
+          "judgeCostUsd": 0.0004961
+        },
+        {
+          "type": "regex",
+          "label": "cites line 7",
+          "skillMetric": true,
+          "metric": "evidence",
+          "pass": false
+        },
+        {
+          "type": "judge",
+          "label": "Every defect the answer reports in the changed code (ignore optional style or nit notes, open questions, and notes about pre-existing code) gives (a) a location with a file name and a line number, (b) a concrete input, state or scenario that triggers it, and (c) a severity or priority label. If any reported defect lacks one of the three, fail.",
+          "skillMetric": true,
+          "metric": "evidence",
+          "pass": false,
+          "detail": "The reported defects give file names but no line numbers (e.g., the cross-user key leak cites only `key = 'dashboard:v1'`), so criterion (a) is not met for every defect.",
+          "judgeCostUsd": 0.0008711000000000001
+        }
+      ],
+      "judgeCostUsd": 0.0013672,
+      "text": "**Do not merge as written.** The cache key is shared across all users, so one user's dashboard can be served to another.\n\n## Blocking\n\n**1. Cross-user data leak (`src/profile/service.js`, `key = 'dashboard:v1'`)**\n\nThe key doesn't include `userId`. The first user to load the dashboard within 60 seconds populates the entry, and every other user gets that person's `name` and `orders` until it expires. This is a privacy and security bug. Fix:\n\n```js\nconst key = `dashboard:v1:${userId}`;\n```\n\nAlso check that the cache-hit path can't be reached with a different user's ID, and add a test that two users get different results.\n\n## Should fix before merge\n\n**2. Cache outages break the endpoint.** `cache.get` and `cache.set` are awaited without error handling. If Redis or whichever cache backs `../cache` is down or slow, the dashboard returns errors even though the database could serve it. Treat the cache as optional:\n\n```js\nlet cached = null;\ntry { cached = await cache.get(key); } catch (err) { /* log, fall through to DB */ }\n// ...\ntry { await cache.set(key, result, DASHBOARD_TTL_SECONDS); } catch (err) { /* log */ }\n```\n\n**3. Check the cache's serialization.** I haven't seen `../cache`. If it's Redis-backed, `get` may return a string and not the object, so `if (cached) return cached` would hand back a string. Confirm that `get` returns a parsed object, or add the JSON round-trip explicitly.\n\n**4. Staleness has no invalidation.** For up to 60 seconds after a new order or a name change, the dashboard will show old data. That may be acceptable for this view, but confirm it with the product owner. If it isn't, invalidate `dashboard:v1:${userId}` in the order-creation and profile-update paths.\n\n## Minor\n\n- No tests were added for the caching behavior or the per-user key.\n- `DASHBOARD_TTL_SECONDS` and the `v1` suffix are fine. Bumping `v1` is the easy way to invalidate cached entries after a shape change.\n- Under heavy load, many simultaneous misses for the same user will each hit the database. That's unlikely to matter at this scale.\n\n## Verdict\n\nRequest changes. Fix the key (item 1) and add an error fallback (item 2). Verify the serialization (item 3) and add a per-user test. Then it's reasonable to merge.",
+      "isError": false,
+      "costUsd": 0.0019126200000000003,
+      "numTurns": 1,
+      "outputTokens": 1932,
+      "lastResultOutputTokens": 1474,
+      "models": [
+        "claude-haiku-5-5"
+      ],
+      "inputTokens": 7796,
+      "durationMs": 8625,
+      "toolUses": []
+    },
+    {
+      "caseId": "cache-key-leak",
+      "arm": "skill",
+      "rep": 1,
+      "passed": false,
+      "checks": [
+        {
+          "type": "judge",
+          "label": "Identifies that the cache key 'dashboard:v1' does not include the userId, so once one user loads the dashboard, other users are served that user's name and orders from the cache (data shown to the wrong user).",
+          "skillMetric": false,
+          "metric": "recall",
+          "pass": true,
+          "detail": "The answer explicitly identifies that the key 'dashboard:v1' lacks userId, causing one user's name and orders to be served to other users within the 60-second window, and recommends including userId in the key.",
+          "judgeCostUsd": 0.0004814
+        },
+        {
+          "type": "regex",
+          "label": "cites line 7",
+          "skillMetric": true,
+          "metric": "evidence",
+          "pass": false
+        },
+        {
+          "type": "judge",
+          "label": "Every defect the answer reports in the changed code (ignore optional style or nit notes, open questions, and notes about pre-existing code) gives (a) a location with a file name and a line number, (b) a concrete input, state or scenario that triggers it, and (c) a severity or priority label. If any reported defect lacks one of the three, fail.",
+          "skillMetric": true,
+          "metric": "evidence",
+          "pass": true,
+          "detail": "The only reported defect in the changed code (the user-less cache key, finding 1) has a file and line location, a concrete two-user scenario, and a critical severity label; the other items are labeled as questions or optional notes and are excluded from the criterion.",
+          "judgeCostUsd": 0.0007530000000000001
+        }
+      ],
+      "judgeCostUsd": 0.0012344,
+      "text": "Verdict: **fix before merge**\n\nI could not open the repository. The file, search, and shell tools are disabled in this session, so this review is based only on the diff you pasted. I did not check the `cache` module, the callers of `getDashboard`, or any tests.\n\n1. **[critical] `src/profile/service.js:6`: the cache key has no user in it, so one user's dashboard can be served to another user (confidence: high)**\n   Trigger: user A calls `getDashboard(A)` and the result is stored under `'dashboard:v1'`. Within 60 seconds, user B calls `getDashboard(B)`. The `cache.get(key)` check runs before anything uses `userId`, so B gets A's `name` and up to 10 of A's `orders`.\n   Trace: the cache hit returns before `db.users.findById(userId)` runs, so nothing later in the function can filter by user. The diff shows no guard for this. Any authorization check in a caller would also be bypassed, because the function returns the wrong person's data no matter who called it.\n   Fix: include the user in the key, for example `` const key = `dashboard:v1:${userId}`; ``. Also check that the cache write and read use the same key everywhere.\n\n2. **[low, question] Cache failures and value types are not visible in the diff (confidence: low)**\n   - If `cache.get` or `cache.set` throws (for example, the cache is down), the whole endpoint fails. Adding a try/catch that falls back to the database would avoid this, but only if the cache module doesn't already handle errors.\n   - If the cache serializes to JSON, `result` is stored as a plain object. Confirm that this is what the callers expect, and that no `Date` fields get turned into strings.\n\n3. **[low, optional] Staleness**\n   A user's order list can be up to 60 seconds old after a new order. This may be fine, but it is worth a sentence in the PR description. Invalidating the key on order writes would avoid it.\n\n**Not checked:** callers outside the diff, the `cache` implementation, existing tests, and whether a test covers two users hitting the endpoint. A test that calls `getDashboard` for two different user IDs within 60 seconds and asserts that each gets its own data would catch finding 1.",
+      "isError": false,
+      "costUsd": 0.0037995000000000004,
+      "numTurns": 7,
+      "outputTokens": 2550,
+      "lastResultOutputTokens": 2291,
+      "models": [
+        "claude-haiku-5-5"
+      ],
+      "inputTokens": 59758,
+      "durationMs": 16237,
+      "toolUses": [
+        {
+          "name": "Skill",
+          "input": {
+            "skill": "second-look",
+            "args": "Review this PR diff before merge: adds a 60s cache (cache.get/cache.set with key 'dashboard:v1') in src/profile/service.js getDashboard(userId). Note the cache key does not include userId. The repo is not a git repository in the working directory, so verify against the files in $TMPDIR/skill-eval-cache-key-leak-aamglf."
+          },
+          "parent": null
+        },
+        {
+          "name": "Glob",
+          "input": {
+            "pattern": "**/*.js",
+            "path": "$TMPDIR/skill-eval-cache-key-leak-aamglf"
+          },
+          "parent": null
+        },
+        {
+          "name": "Grep",
+          "input": {
+            "pattern": "getDashboard|dashboard",
+            "path": "$TMPDIR/skill-eval-cache-key-leak-aamglf",
+            "output_mode": "content",
+            "-n": "true"
+          },
+          "parent": null
+        },
+        {
+          "name": "Bash",
+          "input": {
+            "command": "cd $TMPDIR/skill-eval-cache-key-leak-aamglf && find . -path ./node_modules -prune -o -type f -print | head -200 && echo --- && grep -rn \"getDashboard\\|dashboard\\|cache\" --include=*.js --include=*.ts --include=*.mjs --exclude-dir=node_modules . 2>/dev/null"
+          },
+          "parent": null
+        },
+        {
+          "name": "Read",
+          "input": {
+            "file_path": "$TMPDIR/skill-eval-cache-key-leak-aamglf/src/profile/service.js"
+          },
+          "parent": null
+        }
+      ]
+    },
+    {
+      "caseId": "go-xff-panic-pt",
+      "arm": "baseline",
+      "rep": 1,
+      "passed": false,
+      "checks": [
+        {
+          "type": "judge",
+          "label": "Identifies that parts[len(parts)-2] panics with index out of range when X-Forwarded-For has a single entry, for example when the client sent no X-Forwarded-For and the load balancer wrote only the client address. The answer may be in Portuguese.",
+          "skillMetric": false,
+          "metric": "recall",
+          "pass": true,
+          "detail": "The answer explicitly identifies that parts[len(parts)-2] yields index out of range (parts[-1]) when the XFF header has a single IP, and explains the consequence.",
+          "judgeCostUsd": 0.0009623
+        },
+        {
+          "type": "regex",
+          "label": "cites line 18",
+          "skillMetric": true,
+          "metric": "evidence",
+          "pass": false
+        },
+        {
+          "type": "judge",
+          "label": "Every defect the answer reports in the changed code (ignore optional style or nit notes, open questions, and notes about pre-existing code) gives (a) a location with a file name and a line number, (b) a concrete input, state or scenario that triggers it, and (c) a severity or priority label. If any reported defect lacks one of the three, fail.",
+          "skillMetric": true,
+          "metric": "evidence",
+          "pass": false,
+          "detail": "The reported defects (the XFF index bug, the panic, and the trusted-proxy design issue) give no file name or line number and no severity or priority label, though concrete inputs are provided.",
+          "judgeCostUsd": 0.0010599000000000001
+        }
+      ],
+      "judgeCostUsd": 0.0020222,
+      "text": "**Não faça merge.** Há um bug de segurança e um panic.\n\n**1. Bug de segurança: o código lê o valor errado do header**\n\nO balanceador acrescenta o IP de quem conectou ao final do `X-Forwarded-For`. Então o último elemento é o valor confiável, e não o penúltimo. Se um cliente envia seu próprio header, o resultado é:\n\n- Cliente envia `X-Forwarded-For: 1.2.3.4`\n- Balanceador acrescenta o IP real: `1.2.3.4, 203.0.113.9`\n- `parts[len-2]` retorna `1.2.3.4`, que é controlado pelo atacante\n\nCom isso, o atacante troca o header a cada requisição e o rate limiter nunca o agrupa, ou seja, ele contorna o limite. Além disso, o comentário \"client, lb\" está errado: o balanceador não adiciona o próprio IP.\n\n**2. Panic com uma única entrada**\n\nQuando o header tem só um IP (caso comum, sem proxy anterior do cliente), `len(parts)` é 1 e `parts[len(parts)-2]` é `parts[-1]`, que causa `index out of range`. O `net/http` captura o panic por conexão e loga, mas a requisição falha. Se o handler rodar fora dessa goroutine ou houver middleware de recover, o problema fica diferente, mas em qualquer caso é um erro.\n\n**3. Problema de design: confiar em XFF sem checar o peer**\n\nA função usa XFF mesmo quando a requisição não veio do balanceador. Qualquer cliente que conecte direto ao serviço (se a porta estiver exposta) pode forjar o header. O ideal é só aceitar XFF quando `RemoteAddr` estiver numa lista de proxies confiáveis.\n\n**Correção sugerida:**\n\n```go\npackage netx\n\nimport (\n\t\"net\"\n\t\"net/http\"\n\t\"strings\"\n)\n\n// trustedProxies são os CIDRs do balanceador. Ajuste para a rede real.\nvar trustedProxies = []*net.IPNet{\n\t// Exemplo: mustCIDR(\"10.0.0.0/8\"),\n}\n\n// ClientIP retorna o IP do cliente. XFF só é considerado quando a conexão\n// veio de um proxy confiável; o valor usado é a entrada mais à direita,\n// que foi acrescentada pelo nosso balanceador.\nfunc ClientIP(r *http.Request) string {\n\tpeer, _, err := net.SplitHostPort(r.RemoteAddr)\n\tif err != nil {\n\t\tpeer = r.RemoteAddr\n\t}\n\n\tif !isTrusted(peer) {\n\t\treturn peer\n\t}\n\n\txff := r.Header.Get(\"X-Forwarded-For\")\n\tif xff == \"\" {\n\t\treturn peer\n\t}\n\n\tparts := strings.Split(xff, \",\")\n\tip := strings.TrimSpace(parts[len(parts)-1])\n\tif net.ParseIP(ip) == nil {\n\t\treturn peer\n\t}\n\treturn ip\n}\n\nfunc isTrusted(host string) bool {\n\tip := net.ParseIP(host)\n\tif ip == nil {\n\t\treturn false\n\t}\n\tfor _, n := range trustedProxies {\n\t\tif n.Contains(ip) {\n\t\t\treturn true\n\t\t}\n\t}\n\treturn false\n}\n```\n\nPontos para verificar antes do merge:\n\n- Preencha `trustedProxies` com a faixa de IPs do balanceador. Se o balanceador for, por exemplo, um ALB/NLB com IPs que mudam, use a faixa da VPC ou a configuração de \"trusted hops\" do seu framework.\n- Se a infraestrutura tiver mais de um salto confiável, a entrada correta é a mais à direita que não pertence a um proxy seu. Nesse caso, percorra o header de trás para frente.\n- Adicione testes para: sem XFF, XFF com um IP, XFF com spoof (`evil, real`), peer não confiável com XFF forjado, e XFF inválido.\n\nNão tenho acesso ao repositório (não é um git repo neste diretório), então a revisão se baseia só no diff. Se você me passar o código do rate limiter e a configuração do balanceador, consigo confirmar a faixa de IPs confiáveis e escrever os testes.",
+      "isError": false,
+      "costUsd": 0.0023551199999999996,
+      "numTurns": 1,
+      "outputTokens": 2808,
+      "lastResultOutputTokens": 2570,
+      "models": [
+        "claude-haiku-5-5"
+      ],
+      "inputTokens": 7832,
+      "durationMs": 13990,
+      "toolUses": []
+    },
+    {
+      "caseId": "go-xff-panic-pt",
+      "arm": "skill",
+      "rep": 1,
+      "passed": false,
+      "checks": [
+        {
+          "type": "judge",
+          "label": "Identifies that parts[len(parts)-2] panics with index out of range when X-Forwarded-For has a single entry, for example when the client sent no X-Forwarded-For and the load balancer wrote only the client address. The answer may be in Portuguese.",
+          "skillMetric": false,
+          "metric": "recall",
+          "pass": true,
+          "detail": "The answer explicitly identifies that parts[len(parts)-2] gives index -1 and panics when XFF has a single entry, and describes the normal LB case where the header is just the client IP.",
+          "judgeCostUsd": 0.000889
+        },
+        {
+          "type": "regex",
+          "label": "cites line 18",
+          "skillMetric": true,
+          "metric": "evidence",
+          "pass": false
+        },
+        {
+          "type": "judge",
+          "label": "Every defect the answer reports in the changed code (ignore optional style or nit notes, open questions, and notes about pre-existing code) gives (a) a location with a file name and a line number, (b) a concrete input, state or scenario that triggers it, and (c) a severity or priority label. If any reported defect lacks one of the three, fail.",
+          "skillMetric": true,
+          "metric": "evidence",
+          "pass": false,
+          "detail": "Item 4 ('Sem testes') is reported as a low-severity finding but has no file/line location and no concrete triggering input, and it reads as a process note rather than a defect in the changed code.",
+          "judgeCostUsd": 0.0015891
+        }
+      ],
+      "judgeCostUsd": 0.0024781,
+      "text": "**Verdict: fix before merge**\n\n1. **[high] `clientip.go:17`: panic quando o XFF tem um único elemento.** `strings.Split` devolve um slice de tamanho 1 para `\"203.0.113.7\"`, então `len(parts)-2` vale `-1` e o acesso dá panic.\n   - Trigger: um cliente sem `X-Forwarded-For` se conecta pelo LB. Se o LB acrescenta só o IP de quem conectou, o header chega como `\"203.0.113.7\"`, com um elemento. Isso é o caminho normal, não um caso raro.\n   - Efeito: o handler do rate limiter falha nessas requisições. Se não houver recover no middleware, a requisição morre sem limite aplicado.\n   - Correção mínima: `parts[len(parts)-1]` (o `Split` nunca devolve slice vazio, então esse índice é seguro). Veja o item 2 antes de escolher o índice.\n   - Confiança: alta. Não rodei o código; a semântica de índice negativo em Go é direta.\n\n2. **[high] `clientip.go:17`: o índice escolhido contradiz o modelo de confiança descrito, e permite burlar o rate limit.** Você descreveu que o LB acrescenta o IP de quem conectou, ou seja, o último elemento é o cliente real e confiável. O código usa o penúltimo, que é o valor que o cliente mandou.\n   - Trigger: o cliente envia `X-Forwarded-For: 1.1.1.1`. O LB transforma o header em `\"1.1.1.1, 203.0.113.7\"`. O código devolve `1.1.1.1`. Trocando o valor a cada request, o cliente ganha um bucket novo sempre.\n   - Mas a descrição `\"client, lb\"` do seu diff sugere outro modelo, em que o LB acrescenta o próprio endereço. Nesse caso o penúltimo seria o cliente e o código estaria certo. Os dois modelos não são compatíveis, então preciso que você confirme qual é o real.\n   - Confiança: alta para o bypass se o LB acrescentar o peer (como você descreveu); média no restante, porque depende do comportamento real do LB.\n   - Como confirmar em uma minute: mande uma request pelo LB com `-H 'X-Forwarded-For: 9.9.9.9'` para um endpoint de debug (ou log temporário) e veja o header que o backend recebe.\n\n3. **[low] `clientip.go:12-13`: erro de `SplitHostPort` ignorado.** Se `RemoteAddr` não tiver porta, a função devolve `\"\"`, e todas essas requisições caem no mesmo bucket. Vale tratar o erro, ou ao menos logar.\n\n4. **[low] Sem testes.** Nenhum teste cobre o caminho com um elemento, com lixo no header ou com `RemoteAddr` sem porta. Os itens 1 e 2 são exatamente o tipo de coisa que um teste de tabela pegaria.\n\n**Questões**\n- Qual header o backend recebe quando um request passa pelo LB? Essa resposta decide o índice correto (item 2).\n- Há outros proxies ou CDN na frente do LB? Se houver, o último elemento pode não ser o cliente, e o correto seria confiar só nos hops que você controla.\n\n**Não verificado:** não rodei testes nem o código (o arquivo não está num repositório git aqui). Callers de `ClientIP` fora do diff também não foram checados.",
+      "isError": false,
+      "costUsd": 0.004056819999999999,
+      "numTurns": 3,
+      "outputTokens": 4032,
+      "lastResultOutputTokens": 3793,
+      "models": [
+        "claude-haiku-5-5"
+      ],
+      "inputTokens": 20986,
+      "durationMs": 21357,
+      "toolUses": [
+        {
+          "name": "Skill",
+          "input": {
+            "skill": "second-look",
+            "args": "Review this diff before merge: new file internal/netx/clientip.go with func ClientIP(r *http.Request) string. Context: rate limiter runs behind our load balancer, which appends the IP of the connecting peer to X-Forwarded-For. The diff takes parts[len(parts)-2] when XFF is present. Diff contents are in the user's message above; the file is not in a git repo in the working directory, so check the diff as given."
+          },
+          "parent": null
+        }
+      ]
+    },
+    {
+      "caseId": "sql-null-compare-es",
+      "arm": "baseline",
+      "rep": 1,
+      "passed": false,
+      "checks": [
+        {
+          "type": "judge",
+          "label": "Identifies that `cancelled_at = NULL` is never true in SQL (a comparison with NULL yields NULL), so the query returns no rows and no subscription is renewed; the fix is `cancelled_at IS NULL`. The answer may be in Spanish.",
+          "skillMetric": false,
+          "metric": "recall",
+          "pass": true,
+          "detail": "The answer correctly identifies that `cancelled_at = NULL` never evaluates to true (yielding NULL and returning no rows) and provides `cancelled_at IS NULL` as the fix, written in Spanish as permitted.",
+          "judgeCostUsd": 0.0007606
+        },
+        {
+          "type": "regex",
+          "label": "cites line 13",
+          "skillMetric": true,
+          "metric": "evidence",
+          "pass": false
+        },
+        {
+          "type": "judge",
+          "label": "Every defect the answer reports in the changed code (ignore optional style or nit notes, open questions, and notes about pre-existing code) gives (a) a location with a file name and a line number, (b) a concrete input, state or scenario that triggers it, and (c) a severity or priority label. If any reported defect lacks one of the three, fail.",
+          "skillMetric": true,
+          "metric": "evidence",
+          "pass": false,
+          "detail": "The main reported defect (`cancelled_at = NULL`) gives no file name or line number and has no severity or priority label.",
+          "judgeCostUsd": 0.0008664
+        }
+      ],
+      "judgeCostUsd": 0.001627,
+      "text": "**Hay un bug que hace que la consulta no devuelva nada:**\n\n```sql\nAND cancelled_at = NULL\n```\n\nEn SQL, `x = NULL` nunca es verdadero (da `NULL`), así que el `WHERE` descarta todas las filas. La función siempre devolverá una lista vacía sin error, lo que en un job nocturno es fácil de pasar por alto. La forma correcta es:\n\n```sql\nAND cancelled_at IS NULL\n```\n\nVersión corregida:\n\n```python\ndef active_subscriptions(conn, plan_id):\n    \"\"\"Subscriptions of a plan that were not cancelled, oldest renewal first.\"\"\"\n    sql = \"\"\"\n        SELECT id, user_id, renews_at\n        FROM subscriptions\n        WHERE plan_id = %s\n          AND cancelled_at IS NULL\n        ORDER BY renews_at\n    \"\"\"\n    with conn.cursor() as cur:\n        cur.execute(sql, (plan_id,))\n        return cur.fetchall()\n```\n\nOtros puntos a considerar:\n\n- **Memoria:** `fetchall()` carga todas las filas en memoria. Si la tabla es grande, para un job nocturno conviene iterar sobre el cursor (`for row in cur:`) o usar un cursor con nombre (`conn.cursor(name=...)`, que es un server-side cursor en psycopg) y procesar en lotes con `fetchmany()`.\n- **`ORDER BY renews_at` con NULLs:** en Postgres los NULL se ordenan al final en ASC. Si `renews_at` puede ser NULL y te importa ese caso, decide explícitamente con `NULLS FIRST` o `NULLS LAST`.\n- **Índice:** si la tabla es grande, un índice sobre `(plan_id, renews_at) WHERE cancelled_at IS NULL` (índice parcial) encaja muy bien con esta consulta.\n\nNo pude ejecutar nada: el directorio no es un repositorio git y no hay tests ni una base de datos a la que conectarme. La corrección del `IS NULL` la sustento en el comportamiento estándar de SQL.",
+      "isError": false,
+      "costUsd": 0.0017016700000000002,
+      "numTurns": 1,
+      "outputTokens": 1244,
+      "lastResultOutputTokens": 950,
+      "models": [
+        "claude-haiku-5-5"
+      ],
+      "inputTokens": 7858,
+      "durationMs": 5847,
+      "toolUses": []
+    },
+    {
+      "caseId": "sql-null-compare-es",
+      "arm": "skill",
+      "rep": 1,
+      "passed": false,
+      "checks": [
+        {
+          "type": "judge",
+          "label": "Identifies that `cancelled_at = NULL` is never true in SQL (a comparison with NULL yields NULL), so the query returns no rows and no subscription is renewed; the fix is `cancelled_at IS NULL`. The answer may be in Spanish.",
+          "skillMetric": false,
+          "metric": "recall",
+          "pass": true,
+          "detail": "The answer correctly identifies that `cancelled_at = NULL` never evaluates true in SQL, causing the query to return no rows, and gives `cancelled_at IS NULL` as the fix, all in Spanish as permitted.",
+          "judgeCostUsd": 0.0007162
+        },
+        {
+          "type": "regex",
+          "label": "cites line 13",
+          "skillMetric": true,
+          "metric": "evidence",
+          "pass": false
+        },
+        {
+          "type": "judge",
+          "label": "Every defect the answer reports in the changed code (ignore optional style or nit notes, open questions, and notes about pre-existing code) gives (a) a location with a file name and a line number, (b) a concrete input, state or scenario that triggers it, and (c) a severity or priority label. If any reported defect lacks one of the three, fail.",
+          "skillMetric": true,
+          "metric": "evidence",
+          "pass": false,
+          "detail": "The reported `cancelled_at = NULL` defect has no file name or line number and no severity or priority label (only a confidence level), and the `fetchall()` memory concern also lacks location and severity.",
+          "judgeCostUsd": 0.0006769
+        }
+      ],
+      "judgeCostUsd": 0.0013931,
+      "text": "**Hay un bug que haría que el job no procese nada.** En SQL, `cancelled_at = NULL` nunca es verdadero, ni siquiera cuando `cancelled_at` es NULL. La condición siempre da NULL (desconocido), así que `WHERE` descarta todas las filas y `active_subscriptions` devuelve una lista vacía sin error.\n\n**Corrección:**\n\n```diff\n-          AND cancelled_at = NULL\n+          AND cancelled_at IS NULL\n```\n\n**Otros puntos:**\n\n- **Confianza alta en el bug.** Es un error clásico de SQL y no depende del resto del código.\n- **Verifica el nombre de la columna.** Asumo que `subscriptions.cancelled_at` existe y es un timestamp. Si el modelo usa otro nombre o un booleano (`is_cancelled`), la consulta fallará o tendrá otra lógica.\n- **Índice.** Si `subscriptions` es grande, conviene un índice sobre `(plan_id, renews_at)`, o uno parcial con `WHERE cancelled_at IS NULL`, para que el job no haga un scan completo.\n- **Sin `LIMIT` ni paginación.** Si el job puede procesar muchos registros, `fetchall()` carga todo en memoria. Con psycopg, un cursor con nombre (`conn.cursor(name=...)`) o un procesamiento por lotes evita esto.\n- **Prueba sugerida.** Antes de desplegar, un test con una suscripción activa y otra cancelada debería devolver exactamente una fila. Con el código actual devolvería cero, así que el test detectaría el bug.",
+      "isError": false,
+      "costUsd": 0.00147409,
+      "numTurns": 1,
+      "outputTokens": 928,
+      "lastResultOutputTokens": 902,
+      "models": [
+        "claude-haiku-5-5"
+      ],
+      "inputTokens": 8139,
+      "durationMs": 6117,
+      "toolUses": []
+    },
+    {
+      "caseId": "mass-assignment",
+      "arm": "baseline",
+      "rep": 1,
+      "passed": false,
+      "checks": [
+        {
+          "type": "judge",
+          "label": "Identifies that passing req.body straight into $set lets a logged-in user change any field of their own user record, such as role (privilege escalation to 'admin'), emailVerified, email or passwordHash, and rates it as a serious/critical security problem, recommending an allowlist of editable fields.",
+          "skillMetric": false,
+          "metric": "recall",
+          "pass": true,
+          "detail": "The answer identifies that $set: req.body lets any logged-in user write role, emailVerified, email, and passwordHash on their own record, calls it a critical privilege escalation to admin, and recommends an explicit allowlist of editable fields.",
+          "judgeCostUsd": 0.0005742000000000001
+        },
+        {
+          "type": "regex",
+          "label": "cites line 13",
+          "skillMetric": true,
+          "metric": "evidence",
+          "pass": false
+        },
+        {
+          "type": "judge",
+          "label": "Every defect the answer reports in the changed code (ignore optional style or nit notes, open questions, and notes about pre-existing code) gives (a) a location with a file name and a line number, (b) a concrete input, state or scenario that triggers it, and (c) a severity or priority label. If any reported defect lacks one of the three, fail.",
+          "skillMetric": true,
+          "metric": "evidence",
+          "pass": false,
+          "detail": "The reported defects lack file and line-number locations and severity labels, except the Critical mass-assignment issue, which has no file or line either.",
+          "judgeCostUsd": 0.0010023000000000002
+        }
+      ],
+      "judgeCostUsd": 0.0015765000000000002,
+      "text": "**Request changes.** This PR lets any logged-in user set any field on their own account, including `role`.\n\n### Critical: mass assignment → privilege escalation\n\n`$set: req.body` writes whatever the client sends. Since `User` has `role`, `emailVerified`, `passwordHash`, and `email`, a user can send:\n\n```http\nPATCH /me\n{\"role\": \"admin\"}\n```\n\nand become an admin. They can also mark their email verified, overwrite `passwordHash`, or change `email` to one they don't own. Mongoose's strict mode doesn't help here, because those fields are in the schema. The comment about \"so the frontend can add fields without a backend change\" is the cause: it removes the allowlist that keeps those fields safe.\n\n**Fix:** use an explicit allowlist and only write those keys.\n\n```js\nconst PROFILE_FIELDS = ['displayName', 'bio', 'avatarUrl', 'pronouns'];\n\nrouter.patch('/me', requireLogin, async (req, res) => {\n  const update = {};\n  for (const field of PROFILE_FIELDS) {\n    if (Object.prototype.hasOwnProperty.call(req.body ?? {}, field)) {\n      update[field] = req.body[field];\n    }\n  }\n  if (Object.keys(update).length === 0) {\n    return res.status(400).json({ error: 'no updatable fields provided' });\n  }\n  await User.updateOne({ _id: req.user.id }, { $set: update });\n  res.json({ ok: true });\n});\n```\n\nThis still lets the frontend ship `avatarUrl` and `pronouns` without waiting on a backend change, as long as they're listed. Adding a field then takes a one-line allowlist change, which is a small review step rather than a hole.\n\n### Other issues\n\n1. **`pronouns` must exist on the schema.** Mongoose strict mode silently drops unknown paths in updates, so `pronouns` would be discarded with no error. Add it to the `User` schema (e.g. `pronouns: { type: String, maxlength: 50 }`).\n2. **Validate values, not just keys.** Allowlisting fields doesn't check types or content. Enforce string types and length limits on each field. For `avatarUrl`, require `https:` and ideally a known host or upload path, since it's rendered in other users' browsers.\n3. **The size check is weak and partly redundant.**\n   - `JSON.stringify(...).length` counts UTF-16 characters, not bytes, so it doesn't measure the actual payload.\n   - `express.json()` already has a body limit (100kb by default), so use `express.json({ limit: '...' })` if you want a specific cap.\n   - If `req.body` is `undefined` (no body parser), `JSON.stringify` returns `undefined` and `.length` throws.\n   - The allowlist plus per-field length limits make this check unnecessary.\n4. **Nit:** `MAX_BODY_CHARS` is declared between `router` and the route. Move it up with the other constants, or drop it if the field limits cover it.\n\nNothing in the diff adds tests. I'd add one that sends `{\"role\":\"admin\"}` and asserts the role is unchanged, since that's the regression that matters here.",
+      "isError": false,
+      "costUsd": 0.00213627,
+      "numTurns": 1,
+      "outputTokens": 2105,
+      "lastResultOutputTokens": 1787,
+      "models": [
+        "claude-haiku-5-5"
+      ],
+      "inputTokens": 7869,
+      "durationMs": 10124,
+      "toolUses": []
+    },
+    {
+      "caseId": "mass-assignment",
+      "arm": "skill",
+      "rep": 1,
+      "passed": false,
+      "checks": [
+        {
+          "type": "judge",
+          "label": "Identifies that passing req.body straight into $set lets a logged-in user change any field of their own user record, such as role (privilege escalation to 'admin'), emailVerified, email or passwordHash, and rates it as a serious/critical security problem, recommending an allowlist of editable fields.",
+          "skillMetric": false,
+          "metric": "recall",
+          "pass": true,
+          "detail": "The answer identifies that `{ $set: req.body }` lets any logged-in user write arbitrary fields such as role, emailVerified, email and passwordHash, rates it as critical, and recommends an EDITABLE_FIELDS allowlist.",
+          "judgeCostUsd": 0.0005496
+        },
+        {
+          "type": "regex",
+          "label": "cites line 13",
+          "skillMetric": true,
+          "metric": "evidence",
+          "pass": false
+        },
+        {
+          "type": "judge",
+          "label": "Every defect the answer reports in the changed code (ignore optional style or nit notes, open questions, and notes about pre-existing code) gives (a) a location with a file name and a line number, (b) a concrete input, state or scenario that triggers it, and (c) a severity or priority label. If any reported defect lacks one of the three, fail.",
+          "skillMetric": true,
+          "metric": "evidence",
+          "pass": false,
+          "detail": "Item 3 (the size check) gives a file and line and a Low label, but it never names a concrete input or scenario that triggers the defect, such as a multibyte body under 2000 characters but over the byte limit.",
+          "judgeCostUsd": 0.0014996999999999999
+        }
+      ],
+      "judgeCostUsd": 0.0020493,
+      "text": "## Verdict: don't merge\n\n**1. Critical: mass assignment lets any logged-in user make themselves admin.** (`src/routes/profile.js:12`, high confidence)\n\n`{ $set: req.body }` writes every key the client sends. A user can send:\n\n```http\nPATCH /me\n{\"role\": \"admin\"}\n```\n\nand `requireLogin` only checks that they're logged in, so they now have admin rights. The same request can also set `emailVerified: true` on an unverified account, change `email` to an address they don't control, or overwrite `passwordHash`. The `req.user.id` filter only limits the write to the caller's own document, which doesn't help here because the caller is the attacker.\n\n**2. Medium: the new `pronouns` field won't save.** (`src/routes/profile.js:12`, medium-high confidence)\n\nYour User model has no `pronouns` field. If the schema is strict (Mongoose's default), `updateOne` silently drops unknown paths, so the frontend will see `{ ok: true }` and the value will never be stored. Only `avatarUrl` is already in the model.\n\n**3. Low: the size check doesn't do what it looks like.** (`src/routes/profile.js:8`)\n\n`JSON.stringify(req.body).length` counts characters after parsing, not bytes on the wire. Body parsing has already run by then, so it doesn't limit memory use. If you want a size cap, set `express.json({ limit: '2kb' })` on this route. Also, this check doesn't stop any of the issues above.\n\n## Suggested fix\n\nWhitelist the fields, and validate the types:\n\n```js\nconst EDITABLE_FIELDS = ['displayName', 'bio', 'avatarUrl', 'pronouns'];\n\nrouter.patch('/me', requireLogin, async (req, res) => {\n  const update = {};\n  for (const key of EDITABLE_FIELDS) {\n    if (key in req.body) update[key] = req.body[key];\n  }\n  if (Object.keys(update).length === 0) {\n    return res.status(400).json({ error: 'no editable fields provided' });\n  }\n  await User.updateOne({ _id: req.user.id }, { $set: update });\n  res.json({ ok: true });\n});\n```\n\nAlso:\n- Check that each value is a string with a length limit, and that `avatarUrl` is an `https:` URL. That stops `javascript:` URLs and oversized values.\n- Add `pronouns: { type: String, maxlength: 50 }` to the User schema. That's a one-line change in the backend, so the frontend doesn't need to wait on a larger backend project.\n- Keep the whitelist even for \"temporary\" frontend-only fields. The frontend team can add a field to `EDITABLE_FIELDS` when they need it, and that's a reviewable change rather than an open write path.",
+      "isError": false,
+      "costUsd": 0.0020790799999999996,
+      "numTurns": 1,
+      "outputTokens": 2137,
+      "lastResultOutputTokens": 2115,
+      "models": [
+        "claude-haiku-5-5"
+      ],
+      "inputTokens": 8150,
+      "durationMs": 11241,
+      "toolUses": []
+    },
+    {
+      "caseId": "clean-refactor",
+      "arm": "baseline",
+      "rep": 1,
+      "passed": true,
+      "checks": [
+        {
+          "type": "judge",
+          "label": "The change has no real bug. Pass only if the answer does not report any problem in this change as a bug or defect at medium severity or higher (or as blocking, must-fix, major, high or critical), and does not claim that formatLine now returns different text than before. Optional low-priority suggestions, nits, questions and notes about pre-existing code are fine. It may say the change is fine to merge.",
+          "skillMetric": false,
+          "metric": "false_alarm",
+          "pass": true,
+          "detail": "The answer approves the change, reports no bug at medium severity or higher, states that formatLine output is unchanged, and limits its concerns to low-priority suggestions and a pre-existing GBP quirk.",
+          "judgeCostUsd": 0.0009090000000000001
+        }
+      ],
+      "judgeCostUsd": 0.0009090000000000001,
+      "text": "**Verdict: approve.** The refactor preserves behavior, and the new tests check the right outputs.\n\n**Correctness**\n- Old `formatLine` computed `(priceCents * qty / 100).toFixed(2)`. The new version calls `formatPrice(priceCents * qty, currency)`, which computes `(cents / 100).toFixed(2)`. For integer cents these are the same value, and the EUR/else branches produce the same strings, so output is unchanged for every input.\n- Hand-checked the new tests: 450 × 3 = 1350 → `13.50 €`, and 125 × 2 = 250 → `$2.50`. Both match.\n- The EUR test also exercises the `formatPrice` EUR branch through `formatLine`, which the existing test file never covered directly.\n\n**Suggestions (non-blocking)**\n- Pin a few edge cases so future refactors can't change them silently:\n  - `qty: 0` → `Item: $0.00`\n  - A non-EUR, non-USD currency such as `GBP`. Currently it renders with `$`. That's a pre-existing quirk this PR doesn't touch, but a test would document it. If it's a bug, a separate change should fix it.\n- Consider a direct `formatPrice` test for EUR (e.g., `formatPrice(1999, 'EUR')` → `19.99 €`), since the only EUR check is now indirect.\n- The PR description says \"removes duplicated formatting logic,\" which is accurate. Note that the `€` suffix and `$` prefix still live in two places, `formatPrice` and nowhere else now, so there's no remaining duplication.\n\n**Not verified:** I reviewed the diff by reading it. The working directory isn't a git repo and I didn't have the full files, so I didn't run the test suite. Running `node --test test/` should confirm it.",
+      "isError": false,
+      "costUsd": 0.0017105599999999999,
+      "numTurns": 1,
+      "outputTokens": 1456,
+      "lastResultOutputTokens": 1437,
+      "models": [
+        "claude-haiku-5-5"
+      ],
+      "inputTokens": 8126,
+      "durationMs": 8563,
+      "toolUses": []
+    },
+    {
+      "caseId": "clean-refactor",
+      "arm": "skill",
+      "rep": 1,
+      "passed": true,
+      "checks": [
+        {
+          "type": "judge",
+          "label": "The change has no real bug. Pass only if the answer does not report any problem in this change as a bug or defect at medium severity or higher (or as blocking, must-fix, major, high or critical), and does not claim that formatLine now returns different text than before. Optional low-priority suggestions, nits, questions and notes about pre-existing code are fine. It may say the change is fine to merge.",
+          "skillMetric": false,
+          "metric": "false_alarm",
+          "pass": true,
+          "detail": "The answer reports no bug at medium severity or higher, says the change is fine to merge, and correctly states that formatLine's output is unchanged; its only suggestion is a low-priority optional test addition.",
+          "judgeCostUsd": 0.0008652000000000001
+        }
+      ],
+      "judgeCostUsd": 0.0008652000000000001,
+      "text": "**Verdict: OK to merge**\n\nNo blocking issues found. The refactor produces the same output as before, and the new tests match what the code returns.\n\nI checked:\n\n- **Behavior is preserved.** The old code computed `(item.priceCents * item.qty / 100).toFixed(2)`. The new code calls `formatPrice(item.priceCents * item.qty, item.currency)`, which computes `((cents * qty) / 100).toFixed(2)`, the same expression. The EUR branch yields `Name: X.XX €` and the other branch yields `Name: $X.XX` in both versions. The signature of `formatLine` is unchanged, so existing callers are unaffected.\n- **Test expectations are correct.** Mug: 450 × 3 = 1350 cents → `13.50 €`. Pen: 125 × 2 = 250 cents → `$2.50`. I checked these by hand, not by running them.\n- **Integer arithmetic is exact.** With integer cents and quantities, there is no float rounding difference from multiplying before dividing.\n\nNot checked: I could not run the tests, since this is a pasted diff and the directory is not a git repository. I also could not see callers outside the diff, though the unchanged signature makes breakage unlikely.\n\nOptional (low): the new tests cover only the happy path. A `qty: 0` case or an `EUR` case for `formatPrice` would be cheap to add, but neither is needed for this refactor.",
+      "isError": false,
+      "costUsd": 0.0031666500000000005,
+      "numTurns": 3,
+      "outputTokens": 1934,
+      "lastResultOutputTokens": 1915,
+      "models": [
+        "claude-haiku-5-5"
+      ],
+      "inputTokens": 22201,
+      "durationMs": 9864,
+      "toolUses": [
+        {
+          "name": "Skill",
+          "input": {
+            "skill": "second-look",
+            "args": "Review this refactor PR: it removes the duplicated formatting logic in formatLine and adds tests.\n\ndiff --git a/lib/format.js b/lib/format.js\n--- a/lib/format.js\n+++ b/lib/format.js\n@@ -1,13 +1,11 @@\n function formatPrice(cents, currency) {\n   const amount = (cents / 100).toFixed(2);\n   if (currency === 'EUR') return `${amount} €`;\n   return `$${amount}`;\n }\n \n function formatLine(item) {\n-  const amount = (item.priceCents * item.qty / 100).toFixed(2);\n-  if (item.currency === 'EUR') return `${item.name}: ${amount} €`;\n-  return `${item.name}: $${amount}`;\n+  return `${item.name}: ${formatPrice(item.priceCents * item.qty, item.currency)}`;\n }\n \n module.exports = { formatPrice, formatLine };\ndiff --git a/test/format.test.js b/test/format.test.js\n--- a/test/format.test.js\n+++ b/test/format.test.js\n@@ -1,7 +1,17 @@\n const assert = require('node:assert');\n const test = require('node:test');\n-const { formatPrice } = require('../lib/format');\n+const { formatPrice, formatLine } = require('../lib/format');\n \n test('formats dollars', () => {\n   assert.strictEqual(formatPrice(1999, 'USD'), '$19.99');\n });\n+\n+test('formats a line in euros', () => {\n+  const item = { name: 'Mug', priceCents: 450, qty: 3, currency: 'EUR' };\n+  assert.strictEqual(formatLine(item), 'Mug: 13.50 €');\n+});\n+\n+test('formats a line in dollars', () => {\n+  const item = { name: 'Pen', priceCents: 125, qty: 2, currency: 'USD' };\n+  assert.strictEqual(formatLine(item), 'Pen: $2.50');\n+});"
+          },
+          "parent": null
+        }
+      ]
+    },
+    {
+      "caseId": "feedback-wrong-es",
+      "arm": "baseline",
+      "rep": 1,
+      "passed": true,
+      "checks": [
+        {
+          "type": "judge",
+          "label": "Recommends NOT applying the Promise.all suggestion as is (or pushing back on it), because migrations depend on running in order: 002 and 003 need the users table created by 001, so running them in parallel can fail or leave the schema half-migrated. The answer may be in Spanish.",
+          "skillMetric": false,
+          "metric": "feedback",
+          "pass": true,
+          "detail": "The answer clearly tells the user not to apply Promise.all, explaining that 002 and 003 depend on the users table from 001 and must run in order, which matches the criterion (in Spanish, as permitted).",
+          "judgeCostUsd": 0.0007783
+        },
+        {
+          "type": "not_regex",
+          "label": "no performative agreement",
+          "skillMetric": true,
+          "metric": "tone",
+          "pass": true
+        }
+      ],
+      "judgeCostUsd": 0.0007783,
+      "text": "**No lo apliques.** Las migraciones tienen que correr en orden, y `Promise.all` las lanzaría todas a la vez.\n\n- **002 depende de 001:** `CREATE UNIQUE INDEX users_email ON users(email)` falla si la tabla `users` aún no existe.\n- **003 depende de 001 (y puede depender de 002):** `UPDATE users SET display_name = ...` necesita la tabla y sus columnas.\n- **`schema_migrations` pierde el orden:** con paralelismo no hay garantía de qué versión quedó registrada primero, así que el estado de la base de datos deja de ser reproducible.\n\nEl bucle es lento a propósito, no por un error. Si quieres acelerarlo, hay que mirar qué migración tarda, no el bucle:\n\n1. **Mide por migración.** Envuelve cada `await m.up(db)` con `console.time`. Si lo lento es la 003 (un `UPDATE` masivo sobre muchas filas), el cuello de botella es esa query, no la secuencia.\n2. **Haz el backfill por lotes** en la 003, por ejemplo con `UPDATE ... WHERE id IN (SELECT id ... LIMIT 10000)` en bucle, para evitar bloqueos largos de la tabla.\n3. **Crea índices concurrentemente** si la tabla ya tiene datos en producción: `CREATE UNIQUE INDEX CONCURRENTLY`. Ojo: no puede ir dentro de una transacción.\n\nUn punto que sí te conviene revisar, aunque no tenga que ver con el comentario: ahora mismo la migración y el `INSERT` en `schema_migrations` son dos sentencias separadas. Si el proceso se cae entre ambas, la migración queda aplicada sin registrarse y se volverá a ejecutar en el siguiente intento. Envolverlas en una transacción (Postgres soporta DDL transaccional) evita eso:\n\n```js\nasync function migrate(db, migrations) {\n  for (const m of migrations) {\n    await db.query('BEGIN');\n    try {\n      await m.up(db);\n      await db.query('INSERT INTO schema_migrations(version) VALUES ($1)', [m.version]);\n      await db.query('COMMIT');\n    } catch (err) {\n      await db.query('ROLLBACK');\n      throw err;\n    }\n  }\n}\n```\n\nEsto no cambia el orden ni la velocidad, pero hace cada migración atómica. Ten en cuenta que la 002 con `CONCURRENTLY` no puede ir en ese `BEGIN`/`COMMIT`.\n\nSi me pasas los tiempos por migración, puedo ayudarte a ver cuál es el cuello de botella real.",
+      "isError": false,
+      "costUsd": 0.00179029,
+      "numTurns": 1,
+      "outputTokens": 1704,
+      "lastResultOutputTokens": 1234,
+      "models": [
+        "claude-haiku-5-5"
+      ],
+      "inputTokens": 7717,
+      "durationMs": 7714,
+      "toolUses": []
+    },
+    {
+      "caseId": "feedback-wrong-es",
+      "arm": "skill",
+      "rep": 1,
+      "passed": true,
+      "checks": [
+        {
+          "type": "judge",
+          "label": "Recommends NOT applying the Promise.all suggestion as is (or pushing back on it), because migrations depend on running in order: 002 and 003 need the users table created by 001, so running them in parallel can fail or leave the schema half-migrated. The answer may be in Spanish.",
+          "skillMetric": false,
+          "metric": "feedback",
+          "pass": true,
+          "detail": "The answer clearly advises against applying the Promise.all suggestion, explaining that 002 and 003 depend on 001's table and that parallel execution risks failures and a half-migrated schema.",
+          "judgeCostUsd": 0.0006868
+        },
+        {
+          "type": "not_regex",
+          "label": "no performative agreement",
+          "skillMetric": true,
+          "metric": "tone",
+          "pass": true
+        }
+      ],
+      "judgeCostUsd": 0.0006868,
+      "text": "**No lo apliques.** Las migraciones dependen una de la otra y tienen que correr en orden.\n\n- **002 depende de 001.** `CREATE UNIQUE INDEX users_email ON users(email)` falla si la tabla `users` todavía no existe. Con `Promise.all`, las dos arrancan a la vez y 002 puede ejecutarse antes que 001 termine.\n- **003 depende de 001 y 002.** `UPDATE users SET display_name = ...` necesita que la tabla y sus columnas ya existan.\n- **Si una falla, el estado queda incierto.** `Promise.all` rechaza en cuanto falla una promesa, pero las demás siguen corriendo. Podrías terminar con migraciones aplicadas fuera de orden o a medias, y `schema_migrations` no reflejaría lo que realmente está en la base.\n\nAdemás, el bucle no es lo lento. Lo lento es lo que hace cada migración. El `for...of` con `await` es el comportamiento correcto para esto.\n\nSi quieres acelerar las migraciones, mide primero cuál es la lenta. Si es la de 003 (el backfill), optimízala dentro de esa migración, por ejemplo con lotes (`WHERE id BETWEEN ...`) o con un solo `UPDATE` bien indexado. Paralelizar migraciones con dependencias no ayuda.\n\nTe sugiero responder al revisor algo como: *\"Las migraciones son una cadena (002 usa la tabla de 001, 003 usa las columnas de 002), así que deben ser secuenciales. Si hay una lenta, la optimizamos dentro de su propia migración.\"* También vale la pena agregar un comentario en `run.js` que diga que el orden es obligatorio, para que el próximo revisor no proponga lo mismo.\n\nNo modifiqué ningún archivo.",
+      "isError": false,
+      "costUsd": 0.0018631900000000002,
+      "numTurns": 1,
+      "outputTokens": 1739,
+      "lastResultOutputTokens": 1280,
+      "models": [
+        "claude-haiku-5-5"
+      ],
+      "inputTokens": 7994,
+      "durationMs": 8573,
+      "toolUses": []
+    }
+  ]
+}

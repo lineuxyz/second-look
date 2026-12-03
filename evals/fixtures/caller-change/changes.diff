@@ -1,0 +1,44 @@
+diff --git a/src/users.js b/src/users.js
+--- a/src/users.js
++++ b/src/users.js
+@@ -1,13 +1,9 @@
+ const { db } = require('./db');
+-const { NotFoundError } = require('./errors');
+ 
+-// Returns the user or throws NotFoundError (mapped to a 404 by the error handler).
++// Returns the user, or null when there is no user with that id.
+ async function findUser(id) {
+   const row = await db.one('SELECT id, email, name FROM users WHERE id = $1', [id]);
+-  if (!row) {
+-    throw new NotFoundError(`user ${id} not found`);
+-  }
+-  return row;
++  return row ?? null;
+ }
+ 
+ module.exports = { findUser };
+diff --git a/src/routes/admin.js b/src/routes/admin.js
+--- a/src/routes/admin.js
++++ b/src/routes/admin.js
+@@ -6,6 +6,7 @@ const router = express.Router();
+ router.delete('/admin/accounts/:id', async (req, res, next) => {
+   try {
+     const user = await findUser(req.params.id);
++    if (!user) return res.status(404).json({ error: 'no such user' });
+     // ... deletion elided in this excerpt
+     res.status(204).end();
+   } catch (err) {
+diff --git a/test/users.test.js b/test/users.test.js
+new file mode 100644
+--- /dev/null
++++ b/test/users.test.js
+@@ -0,0 +1,9 @@
++const assert = require('node:assert');
++const test = require('node:test');
++
++test('findUser returns null for a missing id (db mocked)', async () => {
++  const db = require('../src/db');
++  db.db.one = async () => undefined;
++  const { findUser } = require('../src/users');
++  assert.strictEqual(await findUser('nope'), null);
++});
